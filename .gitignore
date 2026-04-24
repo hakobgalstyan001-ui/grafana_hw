@@ -1,0 +1,10 @@
+.env
+*.pem
+*.key
+grafana.db
+grafana-storage/
+data/
+logs/
+.DS_Store
+__pycache__/
+*.pyc
